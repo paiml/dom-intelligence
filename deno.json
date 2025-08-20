@@ -1,0 +1,53 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "strictFunctionTypes": true,
+    "strictBindCallApply": true,
+    "strictPropertyInitialization": true,
+    "noImplicitThis": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "allowUnreachableCode": false,
+    "allowUnusedLabels": false
+  },
+  "fmt": {
+    "include": ["scripts/", "tests/"],
+    "exclude": ["tests/fixtures/"],
+    "options": {
+      "useTabs": false,
+      "lineWidth": 100,
+      "indentWidth": 2,
+      "singleQuote": false,
+      "proseWrap": "preserve"
+    }
+  },
+  "lint": {
+    "include": ["scripts/", "tests/"],
+    "exclude": ["tests/fixtures/"],
+    "rules": {
+      "tags": ["recommended"],
+      "include": ["ban-untagged-todo", "no-explicit-any"],
+      "exclude": ["no-unused-vars"]
+    }
+  },
+  "test": {
+    "include": ["tests/"],
+    "exclude": ["tests/fixtures/"]
+  },
+  "tasks": {
+    "dev": "deno run --watch --allow-all scripts/main.ts",
+    "test": "deno test --allow-all --coverage=coverage",
+    "bench": "deno bench --allow-all"
+  },
+  "nodeModulesDir": "auto",
+  "imports": {
+    "playwright": "npm:playwright@1.51.0",
+    "puppeteer": "npm:puppeteer@23.5.0"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "generatedAt": "2025-08-20T13:57:11.223Z",
+    "totalProperties": 5,
+    "filteredProperties": 5,
+    "averageConfidence": 12,
+    "averageDOM": 30,
+    "processingStats": {
+      "min": 0,
+      "max": 171.23914000000013,
+      "average": 34.24782800000003,
+      "p50": 0,
+      "p95": 171.23914000000013
+    }
+  },
+  "results": [
+    {
+      "property": {
+        "id": "lucasfox-jav60165",
+        "url": "https://www.lucasfox.com/property-for-sale/spain/costa-blanca/javea/house-villa/jav60165.html",
+        "portal": "lucasfox",
+        "price": 1250000,
+        "location": "Javea, Costa Blanca, Spain"
+      },
+      "domAnalysis": {
+        "consensusDOM": 30,
+        "confidence": 62,
+        "algorithm": "single_source_fallback",
+        "divergence": 0,
+        "sourcesUsed": 1
+      },
+      "performance": {
+        "processingTime": 171.23914000000013,
+        "cacheHit": false
+      }
+    },
+    {
+      "property": {
+        "id": "idealista-105729795",
+        "url": "https://www.idealista.com/inmueble/105729795/",
+        "portal": "idealista",
+        "price": 850000,
+        "location": "Valencia, Spain"
+      },
+      "domAnalysis": {
+        "consensusDOM": -1,
+        "confidence": 0,
+        "algorithm": "error",
+        "divergence": 100,
+        "sourcesUsed": 0
+      },
+      "performance": {
+        "processingTime": 0,
+        "cacheHit": false
+      },
+      "error": "Insufficient valid extraction results for consensus"
+    },
+    {
+      "property": {
+        "id": "idealista-107585420",
+        "url": "https://www.idealista.com/inmueble/107585420/foto/1/",
+        "portal": "idealista",
+        "price": 695000,
+        "location": "Valencia, Spain"
+      },
+      "domAnalysis": {
+        "consensusDOM": -1,
+        "confidence": 0,
+        "algorithm": "error",
+        "divergence": 100,
+        "sourcesUsed": 0
+      },
+      "performance": {
+        "processingTime": 0,
+        "cacheHit": false
+      },
+      "error": "Insufficient valid extraction results for consensus"
+    },
+    {
+      "property": {
+        "id": "idealista-108343849",
+        "url": "https://www.idealista.com/inmueble/108343849/#",
+        "portal": "idealista",
+        "price": 420000,
+        "location": "Valencia, Spain"
+      },
+      "domAnalysis": {
+        "consensusDOM": -1,
+        "confidence": 0,
+        "algorithm": "error",
+        "divergence": 100,
+        "sourcesUsed": 0
+      },
+      "performance": {
+        "processingTime": 0,
+        "cacheHit": false
+      },
+      "error": "Insufficient valid extraction results for consensus"
+    },
+    {
+      "property": {
+        "id": "idealista-108423788",
+        "url": "https://www.idealista.com/inmueble/108423788/",
+        "portal": "idealista",
+        "price": 365000,
+        "location": "Valencia, Spain"
+      },
+      "domAnalysis": {
+        "consensusDOM": -1,
+        "confidence": 0,
+        "algorithm": "error",
+        "divergence": 100,
+        "sourcesUsed": 0
+      },
+      "performance": {
+        "processingTime": 0,
+        "cacheHit": false
+      },
+      "error": "Insufficient valid extraction results for consensus"
+    }
+  ]
+}

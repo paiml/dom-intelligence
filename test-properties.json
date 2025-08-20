@@ -1,0 +1,47 @@
+[
+  {
+    "id": "idealista-105729795",
+    "url": "https://www.idealista.com/inmueble/105729795/",
+    "portal": "idealista",
+    "referenceNumber": "105729795",
+    "price": 850000,
+    "location": "Valencia, Spain",
+    "extractedAt": "2024-08-20T10:00:00.000Z"
+  },
+  {
+    "id": "lucasfox-jav60165",
+    "url": "https://www.lucasfox.com/property-for-sale/spain/costa-blanca/javea/house-villa/jav60165.html",
+    "portal": "lucasfox",
+    "referenceNumber": "JAV60165",
+    "price": 1250000,
+    "location": "Javea, Costa Blanca, Spain",
+    "extractedAt": "2024-08-20T10:00:00.000Z"
+  },
+  {
+    "id": "idealista-107585420",
+    "url": "https://www.idealista.com/inmueble/107585420/foto/1/",
+    "portal": "idealista",
+    "referenceNumber": "107585420",
+    "price": 695000,
+    "location": "Valencia, Spain",
+    "extractedAt": "2024-08-20T10:00:00.000Z"
+  },
+  {
+    "id": "idealista-108343849",
+    "url": "https://www.idealista.com/inmueble/108343849/#",
+    "portal": "idealista",
+    "referenceNumber": "108343849",
+    "price": 420000,
+    "location": "Valencia, Spain",
+    "extractedAt": "2024-08-20T10:00:00.000Z"
+  },
+  {
+    "id": "idealista-108423788",
+    "url": "https://www.idealista.com/inmueble/108423788/",
+    "portal": "idealista",
+    "referenceNumber": "108423788",
+    "price": 365000,
+    "location": "Valencia, Spain",
+    "extractedAt": "2024-08-20T10:00:00.000Z"
+  }
+]
